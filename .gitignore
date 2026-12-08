@@ -1,0 +1,7 @@
+# Konfigurasi lokal / hasil deploy (tidak perlu di repo)
+.claude/
+.netlify/
+.deploy/
+node_modules/
+*.backup.json
+catat-uang-backup-*.json

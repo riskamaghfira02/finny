@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="Catat Uang Yuk — pantau gaji, pengeluaran wajib, utang piutang, dan tabungan uang/emas.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Catat Uang">
+  <title>Catat Uang Yuk</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="brand-logo">Rp</span>
+        <div>
+          <div class="brand-title">Catat Uang Yuk</div>
+          <div class="brand-sub" id="greeting">Halo!</div>
+        </div>
+      </div>
+      <button class="icon-btn" id="btnSettings" aria-label="Pengaturan">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.3 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1L9 21h4l.3-2.9c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+      </button>
+    </div>
+    <div class="month-nav" id="monthNav">
+      <button class="icon-btn small" id="prevMonth" aria-label="Bulan sebelumnya">‹</button>
+      <div class="month-label"><div id="monthLabel"></div><div class="month-sub" id="monthSub"></div></div>
+      <button class="icon-btn small" id="nextMonth" aria-label="Bulan berikutnya">›</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button data-page="home" class="active">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>
+      <span>Beranda</span>
+    </button>
+    <button data-page="masuk">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 20 5 13l1.4-1.4 4.6 4.6V4h2v12.2l4.6-4.6L19 13z"/></svg>
+      <span>Pemasukan</span>
+    </button>
+    <button data-page="keluar">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l7 7-1.4 1.4L13 7.8V20h-2V7.8l-4.6 4.6L5 11z"/></svg>
+      <span>Pengeluaran</span>
+    </button>
+    <button data-page="utang">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h7v-2.5c0-.9.3-1.7.9-2.4A9 9 0 0 0 8 13zm8 0c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg>
+      <span>Utang</span>
+    </button>
+    <button data-page="simpanan">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2h2V8zm-6 6V10h7v4zm3-1.2a.8.8 0 1 1 .8-.8.8.8 0 0 1-.8.8z"/></svg>
+      <span>Simpanan</span>
+    </button>
+  </nav>
+
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" id="sheet"></div>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
