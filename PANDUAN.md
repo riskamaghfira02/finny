@@ -16,22 +16,23 @@ Aplikasi pencatat keuangan pribadi yang bisa dipasang di HP/tablet (Android & iP
 
 ## Cara memasang di HP / tablet
 
-Aplikasi harus dibuka dari alamat **https** agar bisa dipasang. Cara termudah (gratis):
+Aplikasi online di GitHub Pages: **https://riskamaghfira02.github.io/finny/**
+(kode di repo https://github.com/riskamaghfira02/finny, branch `main`).
 
-### Pilihan A — Netlify Drop (paling mudah, ±2 menit)
-1. Di komputer, buka https://app.netlify.com/drop dan buat akun gratis.
-2. Seret (drag) **folder `Catat_Uang_Yuk`** ini ke halaman tersebut.
-3. Netlify akan memberi alamat seperti `https://nama-acak.netlify.app`. Buka alamat itu di HP.
-
-### Pilihan B — GitHub Pages
-1. Buat repository baru di GitHub, unggah semua file di folder ini.
-2. Settings → Pages → Branch `main` → Save. Alamatnya `https://namaanda.github.io/nama-repo/`.
-
-### Lalu pasang di HP
+### Pasang di HP
 - **Android (Chrome)**: buka alamatnya → menu ⋮ → **Instal aplikasi** / **Tambahkan ke layar utama**.
 - **iPhone / iPad (Safari)**: buka alamatnya → tombol Bagikan ⬆️ → **Tambah ke Layar Utama**.
 
 Ikon "Rp" akan muncul di layar utama. Setelah terpasang, aplikasi bisa dipakai tanpa internet.
+
+### Memperbarui aplikasi
+Setelah file diubah, kirim ke GitHub dari folder ini:
+```
+git add -A
+git commit -m "Pembaruan"
+git push
+```
+GitHub Pages memperbarui situs dalam 1–2 menit; aplikasi di HP ikut ter-update saat dibuka dengan internet. Data di HP tidak hilang.
 
 ## Isi folder
 | File | Fungsi |
